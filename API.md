@@ -26,10 +26,10 @@
 ```
 
 ## 처음 입력할 때
-그냥 POST, JSON 스트링
+POST, JSON 스트링
 
 ## 수정 했을 때
-같은 구조로 PUT, JSON 스트링
+PUT, JSON 스트링
 
 ## 데이터 읽어올 때 
 GET, JSON 스트링
